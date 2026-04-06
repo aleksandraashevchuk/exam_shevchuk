@@ -16,7 +16,7 @@ class Lesson(db.Model):
             "id": self.id,
             "name": self.name,
             "time": self.time.strftime("%H:%M"),
-             # "room": self.room
+            "room": self.room
         }
 
 
